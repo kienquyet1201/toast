@@ -1,0 +1,114 @@
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 750px;
+}
+.color-text{
+    width: 230px;
+    margin: 10 auto;
+    background: linear-gradient(to right, white, gray); 
+    background-clip: text;
+    color: transparent;
+}
+h2{
+    color: white;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+.box{
+    margin-top: 75px ;
+    background-color: #171920;
+    width: 500px;
+    height: 230px;
+    border-radius: 15px;
+}
+.text{
+    padding: 30px 40px;
+    color: gray;
+}
+.mini{
+    display: flex;
+    padding: 0px 30px;
+    flex: 1;
+    margin: 5px;        
+    height: 10px;
+    gap: 10px;
+}
+.success{
+    display: flex;
+    background-color: #233830;
+    height: 50px;
+    flex: 1;
+    color: #34b364;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.error{
+    display: flex;
+    background-color: #311E24;
+    flex: 1;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    color: #b6423e;
+    cursor: pointer;
+}
+.info{
+    display: flex;
+    background-color: #1A2539;
+    flex: 1;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    color: #3266ba;
+    cursor: pointer;
+}
+.warning{
+    display: flex;
+    background-color: #31281C;
+    flex: 1;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    color:#F8A20D;
+    cursor: pointer;
+}
+.button{
+    display: flex;
+    flex-direction: column;
+    width: 100% ;
+}
+#toast-container {
+    position: fixed;
+    top: 32px;
+    right: 32px;
+    z-index: 999999;
+}
+
+.toast {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 4px;
+    padding: 12px 0;
+    min-width: 350px;
+    max-width: 400px;
+    border-left: 6px solid;
+    box-shadow: 0 5px 8px rgba(0, 0, 0, 0.08);
+    margin-bottom: 15px;
+    transition: all linear 0.3s;
+    padding-left:30px ;
+}
+
+.toast--success { border-color: #47d864; }
+.toast--info { border-color: #2f86eb; }
+.toast--warning { border-color: #ffc021; }
+.toast--error { border-color: #ff623d; }
